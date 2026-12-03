@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <style>
+        :root {
+            --image-background: #e5f4f1;
+            --skin: #f3c9a9;
+            --primary: #17324d;
+            --text: #263238;
+            --green: #147d70;
+            --accent: #65d6c3;
+        }
+    </style>
+    <rect width="400" height="400" rx="20" fill="var(--image-background)"/>
+    <circle cx="200" cy="155" r="85" fill="var(--skin)" stroke="var(--primary)" stroke-width="6"/>
+    <path d="M115 155c0-90 170-110 170 0-35-12-65-37-84-70-20 36-48 60-86 70z" fill="var(--text)"/>
+    <circle cx="165" cy="160" r="8" fill="var(--primary)"/>
+    <circle cx="235" cy="160" r="8" fill="var(--primary)"/>
+    <path d="M170 205c20 18 40 18 60 0" fill="none" stroke="var(--primary)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M70 380c12-95 60-140 130-140s118 45 130 140" fill="var(--green)" stroke="var(--primary)" stroke-width="6"/>
+    <g fill="var(--accent)" stroke="var(--primary)" stroke-width="2">
+        <circle cx="165" cy="160" r="4"/>
+        <circle cx="235" cy="160" r="4"/>
+        <circle cx="200" cy="185" r="4"/>
+        <circle cx="170" cy="205" r="4"/>
+        <circle cx="230" cy="205" r="4"/>
+    </g>
+</svg>
