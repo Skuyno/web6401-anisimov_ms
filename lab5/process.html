@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Этапы создания аватара</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a class="logo" href="index.html">Avatar Lab</a>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="technology.html">Технология</a>
+                <a class="active" href="process.html">Этапы</a>
+                <a href="request.html">Заявка</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-title">
+            <h1>Этапы создания аватара</h1>
+            <p>Процесс состоит из нескольких последовательных действий.</p>
+        </section>
+
+        <section class="steps">
+            <article>
+                <span>1</span>
+                <div>
+                    <h2>Запись видео</h2>
+                    <p>Человек записывает лицо на камеру при хорошем освещении.</p>
+                </div>
+            </article>
+            <article>
+                <span>2</span>
+                <div>
+                    <h2>Обработка кадров</h2>
+                    <p>Программа находит лицо и вычисляет параметры его движения.</p>
+                </div>
+            </article>
+            <article>
+                <span>3</span>
+                <div>
+                    <h2>Анимация</h2>
+                    <p>Полученные параметры применяются к цифровому персонажу.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section">
+            <h2>Примеры цифровых аватаров</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="text-left">Аватар</th>
+                            <th class="text-center">Тип</th>
+                            <th class="text-right">Назначение</th>
+                        </tr>
+                    </thead>
+                    <tbody id="avatar-table-body"></tbody>
+                </table>
+            </div>
+            <p id="table-status" class="status" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Лабораторная работа №5</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+    "name": "avatar-lab5",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "http-server .. -a 127.0.0.1 -p 8080 -c-1",
+        "server": "mock-json-server data.json --port=3000"
+    },
+    "devDependencies": {
+        "http-server": "14.1.1",
+        "mock-json-server": "1.3.6"
+    }
+}
